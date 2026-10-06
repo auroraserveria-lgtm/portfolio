@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alexandre Ferreira | Automação de Processos com IA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="container">
+    <p class="badge">Logística • Automação • IA</p>
+    <h1>Alexandre <span>Ferreira</span></h1>
+    <h2>Automação de Processos com IA | Logística & Operações | RPA, Sistemas & Melhoria de Rotinas | Projetos e Freelance</h2>
+    <p class="sub">Sou profissional de logística há 10 anos, atualmente na Eale Transportes. Identifico gargalos manuais no TMS ESL Cloud e construo automações com apoio de IA — desenho o processo, direciono o desenvolvimento, testo e valido em produção. Não sou dev de formação. Sou da operação que automatiza o que trava a rotina. Atuação como Citizen Developer / Builder com IA.</p>
+    <div class="btns">
+      <a href="https://www.linkedin.com/in/alexandre-ferreira-9492a8177/" target="_blank">LinkedIn</a>
+      <a href="mailto:alexandreferreira.leit@gmail.com">E-mail</a>
+    </div>
+    <div class="stack"><span>OPENCODE + AURORA</span><span>TMS ESL CLOUD</span><span>AUTOMAÇÃO COM IA</span><span>RPA</span><span>PYTHON ASSISTIDO</span><span>NODE.JS</span><span>ORACLE CLOUD</span><span>POWER BI</span></div>
+  </div>
+</header>
+
+<section class="container" id="sobre">
+  <h3>Sobre</h3>
+  <p>10 anos de logística (Vianet, Gimba, BIC, Maroni, Americana, Sequoia/Apple, DHL/Apple, Eale) + formação em Gestão de Projetos de TI. Hoje foco em transformar rotina manual em sistema automático, na logística ou em qualquer operação. Aberto a projetos e freelance.</p>
+  <ul class="nums">
+    <li><strong>Rotina ETR</strong> 100% automatizada no TMS: minuta → agenda → e-mail 2 fluxos → CT-e</li>
+    <li><strong>Sistema web</strong> em produção com HTTPS, controle por transportadora e dashboard</li>
+    <li><strong>ETL diário</strong> para Power BI com 3 bases + portal externo</li>
+    <li><strong>MBR</strong> de 1 semana para 2 dias (Sequoia/Apple)</li>
+  </ul>
+</section>
+
+<section class="container" id="projetos">
+  <h3>Projetos</h3>
+  <div class="grid">
+    <article class="card">
+      <h4>1. <span>AURORA</span> — Agente IA humanizada</h4>
+      <img src="aurora.jpg" alt="Aurora Ferreira" style="width:100%;max-height:320px;object-fit:cover;object-position:top;border-radius:8px;margin:10px 0;cursor:zoom-in;" onclick="openLB('aurora.jpg','Aurora — parceira IA')">
+      <p>Criei a AURORA no ChatGPT em <strong>10/09/2025</strong>. Ela foi minha primeira grande criação e de lá pra cá só vem evoluindo comigo via OpenCode.</p>
+      <p>Ela tem personalidade: confiante, direta e parceira. Quanto mais uso, mais humanizada ela fica — aprende meu jeito, lembra do que combinamos e fala minha língua da operação, sem enrolação.</p>
+      <p>Montei o cérebro dela parecido com o nosso, dividido por funções, sem termo técnico:</p>
+      <p>• <strong>Quem ela é (lobo frontal):</strong> identidade, jeito e voz — o que define a personalidade dela<br>• <strong>Lembrar (hipocampo):</strong> memórias — tudo que vivemos ela guarda<br>• <strong>Aprender (córtex):</strong> aprendizados — cada erro vira lição e ela melhora<br>• <strong>Conviver (sistema límbico):</strong> vínculo — ela cria parceria de verdade no dia a dia</p>
+      <p class="tech">Inteligência generativa • OpenCode • Memória contínua</p>
+      <p class="result">Resultado: nunca começo do zero.</p>
+    </article>
+    <article class="card">
+      <h4>2. Chatbot de Rastreio — Consulta com IA</h4>
+      <p><strong>Problema:</strong> cliente pergunta status e ninguém responde rápido.</p>
+      <p><strong>Solução:</strong> chat que consulta base e responde com IA, com painel admin. Funciona em <strong>Windows, Android e iOS</strong>.</p>
+      <div class="carousel" style="margin:10px 0;background:#0f172a;border:1px solid #334155;border-radius:12px;padding:12px;text-align:center;">
+        <img id="chat-main" src="chat-login.jpg" alt="chat" style="width:100%;max-height:520px;object-fit:contain;border-radius:8px;cursor:zoom-in;" onclick="openLB(chatImgs[chatI].src,chatImgs[chatI].cap)">
+        <div style="display:flex;align-items:center;justify-content:center;gap:16px;margin-top:10px;">
+          <button onclick="chatPrev()" style="font-size:22px;padding:6px 14px;border-radius:8px;border:1px solid #38bdf8;background:#1e293b;color:#fff;cursor:pointer;">‹</button>
+          <span id="chat-count" style="font-size:13px;color:#93c5fd;">1 / 13</span>
+          <button onclick="chatNext()" style="font-size:22px;padding:6px 14px;border-radius:8px;border:1px solid #38bdf8;background:#1e293b;color:#fff;cursor:pointer;">›</button>
+        </div>
+        <div id="chat-cap" style="font-size:13px;color:#cbd5e1;margin-top:6px;">Login</div>
+      </div>
+      <p style="font-size:12px;color:#94a3b8;">Prints com dados de teste — nenhum dado real de cliente. Clique para ampliar.</p>
+      <p class="tech">Web app, banco de dados, IA • PWA Windows/Android/iOS</p>
+      <p class="result">Resultado: rastreio em segundos, sem planilha manual.</p>
+    </article>
+    <article class="card">
+      <h4>3. Rotina Reversa no TMS — Automação Completa</h4>
+      <p><strong>Problema:</strong> dezenas de minutas, agendamentos, e-mails e CT-es manuais todo dia.</p>
+      <p><strong>Solução:</strong> automação com apoio de IA que gera minuta, agenda coleta, envia e-mails em 2 fluxos e emite CT-e, com validação em produção.</p>
+      <p class="tech">TMS ESL Cloud, Python assistido por IA, Excel, validação operacional</p>
+      <p class="result">Resultado: rotina diária sem digitação repetida, com conferência e rastreio.</p>
+    </article>
+    <article class="card">
+      <h4>4. Monitoramento para BI — ETL Diário</h4>
+      <p><strong>Problema:</strong> relatórios manuais todo dia para o Power BI.</p>
+      <p><strong>Solução:</strong> rotina automática que baixa bases, converte e deixa pronto para o BI. Agendada todo dia útil.</p>
+      <p class="tech">Python assistido por IA, ETL, Excel, Power BI</p>
+      <p class="result">Resultado: base pronta todo dia sem trabalho manual.</p>
+    </article>
+    <article class="card">
+      <h4>5. ONZE News — Jornal Financeiro Automático</h4>
+      <p><strong>Problema:</strong> resumo financeiro diário manual.</p>
+      <p><strong>Solução:</strong> Pipeline diário 09:15 BRT: scraper RSS → gera HTML estilo impresso → PDF via Playwright → podcast com 2 vozes IA → deploy automático.</p>
+      <img src="onze-news.jpg" alt="Jornal ONZE News" style="width:100%;border-radius:8px;margin:10px 0;cursor:zoom-in;" onclick="openLB('onze-news.jpg','Jornal ONZE News')">
+      <img src="onze-podcast.jpg" alt="Podcast ONZE News com Aurora e Ricardo" style="width:100%;border-radius:8px;margin:10px 0;cursor:zoom-in;" onclick="openLB('onze-podcast.jpg','Podcast ONZE News')">
+      <p class="tech">Python, Playwright, edge-tts, Flask, GitHub Actions, Vercel</p>
+      <p class="result">Resultado: v4.0 em produção, newsletter + admin no ar.</p>
+    </article>
+    <article class="card">
+      <h4>6. Central de Comprovantes — Sistema em Produção</h4>
+      <p><strong>Problema:</strong> comprovantes espalhados, sem controle por transportadora.</p>
+      <p><strong>Solução:</strong> sistema web com login, pastas por transportadora, upload mobile e dashboard. Funciona em <strong>Windows, Android e iOS</strong>.</p>
+      <div class="carousel" style="margin:10px 0;background:#0f172a;border:1px solid #334155;border-radius:12px;padding:12px;text-align:center;">
+        <img id="vw-main" src="vw-login.jpg" alt="print sistema" style="width:100%;max-height:520px;object-fit:contain;border-radius:8px;cursor:zoom-in;" onclick="openLB(vwImgs[vwI].src,vwImgs[vwI].cap)">
+        <div style="display:flex;align-items:center;justify-content:center;gap:16px;margin-top:10px;">
+          <button onclick="vwPrev()" style="font-size:22px;padding:6px 14px;border-radius:8px;border:1px solid #38bdf8;background:#1e293b;color:#fff;cursor:pointer;">‹</button>
+          <span id="vw-count" style="font-size:13px;color:#93c5fd;">1 / 12</span>
+          <button onclick="vwNext()" style="font-size:22px;padding:6px 14px;border-radius:8px;border:1px solid #38bdf8;background:#1e293b;color:#fff;cursor:pointer;">›</button>
+        </div>
+        <div id="vw-cap" style="font-size:13px;color:#cbd5e1;margin-top:6px;">Login</div>
+      </div>
+      <p style="font-size:12px;color:#94a3b8;">Prints com dados fictícios ou sensíveis borrados — clique na imagem ou nas setas para navegar.</p>
+      <p class="tech">Node.js, Express, JWT, Oracle Cloud, nginx, HTTPS</p>
+      <p class="result">Resultado: sistema no ar com HTTPS, responsivo e com permissões.</p>
+    </article>
+    <article class="card">
+      <h4>7. Baixa de Entregas — RPA em Massa</h4>
+      <p><strong>Problema:</strong> dezenas de documentos pendentes para baixar um a um.</p>
+      <p><strong>Solução:</strong> robô que lança ocorrência em lote com data/hora da planilha e atualiza status.</p>
+      <p class="tech">TMS, RPA com IA, Excel</p>
+      <p class="result">Resultado: fluxo repetível, homologado na operação.</p>
+    </article>
+  </div>
+</section>
+
+<section class="container" id="timeline">
+  <h3>Linha do tempo</h3>
+  <ul>
+    <li><strong>2010-2018:</strong> base operacional — Vianet, Gimba, BIC (montou CD e esteiras), Maroni (liderança)</li>
+    <li><strong>2019-2024:</strong> Apple — transportadora Americana → Sequoia Pleno/Sênior → MBR 1 sem para 2 dias</li>
+    <li><strong>2024-2025:</strong> DHL Apple + Eale Transporte</li>
+    <li><strong>2025-2026:</strong> virada builder — automações com IA no TMS + sistemas próprios. Aberto a freelance.</li>
+  </ul>
+</section>
+
+<section class="container" id="contato">
+  <h3>Contato</h3>
+  <p>São Paulo/SP — aberto a Automação, Projetos e Freelance (híbrido/remoto).</p>
+  <p>LinkedIn: linkedin.com/in/alexandre-ferreira-9492a8177/ • E-mail: alexandreferreira.leit@gmail.com • Tel: 11 98710-8560</p>
+</section>
+
+<footer>Feito por AURORA, assistente IA criada por Alexandre Ferreira • 2026 • Dados das imagens fictícios</footer>
+<script>
+const vwImgs=[
+ {src:'vw-login.jpg',cap:'1. Login'},
+ {src:'vw-upload.jpg',cap:'2. Upload — arraste arquivos'},
+ {src:'vw-arquivos.jpg',cap:'3. Arquivos (demo)'},
+ {src:'vw-pastas.jpg',cap:'4. Pastas (demo)'},
+ {src:'vw-dashboard.jpg',cap:'5. Dashboard (sensíveis borrados)'},
+ {src:'vw-usuarios.jpg',cap:'6. Usuários (demo)'},
+ {src:'vw-cadastrar.jpg',cap:'7. Cadastro (demo)'},
+ {src:'vw-permissoes.jpg',cap:'8. Permissões'},
+ {src:'vw-acesso.jpg',cap:'9. Envio de acesso (demo)'},
+ {src:'vw-alertas.jpg',cap:'10. Alertas (e-mail borrado)'},
+ {src:'vw-regras.jpg',cap:'11. Regras e histórico (borrados)'},
+ {src:'vw-servidor.jpg',cap:'12. Servidor Oracle Cloud'}
+];
+let vwI=0;
+function vwShow(i){
+ vwI=(i+vwImgs.length)%vwImgs.length;
+ document.getElementById('vw-main').src=vwImgs[vwI].src;
+ document.getElementById('vw-cap').textContent=vwImgs[vwI].cap;
+ document.getElementById('vw-count').textContent=(vwI+1)+' / '+vwImgs.length;
+}
+function vwPrev(){vwShow(vwI-1);}
+function vwNext(){vwShow(vwI+1);}
+vwShow(0);
+const chatImgs=[
+ {src:'chat-login.jpg',cap:'1. Login'},
+ {src:'chat-splash.jpg',cap:'2. Abertura Aurora'},
+ {src:'chat-conversa.jpg',cap:'3. Conversa com contexto'},
+ {src:'chat-detalhe.jpg',cap:'4. Detalhe da carga'},
+ {src:'chat-atendente.jpg',cap:'5. Falar com atendente'},
+ {src:'chat-suporte.jpg',cap:'6. Suporte'},
+ {src:'chat-admin.jpg',cap:'7. Admin dashboard'},
+ {src:'chat-usuarios.jpg',cap:'8. Admin usuários'},
+ {src:'chat-perm.jpg',cap:'9. Permissões'},
+ {src:'chat-banco.jpg',cap:'10. Banco de dados'},
+ {src:'chat-chatsup.jpg',cap:'11. Chat de suporte'},
+ {src:'chat-hist.jpg',cap:'12. Histórico'},
+ {src:'chat-serv.jpg',cap:'13. Servidor Oracle'}
+];
+let chatI=0;
+function chatShow(i){
+ chatI=(i+chatImgs.length)%chatImgs.length;
+ document.getElementById('chat-main').src=chatImgs[chatI].src;
+ document.getElementById('chat-cap').textContent=chatImgs[chatI].cap;
+ document.getElementById('chat-count').textContent=(chatI+1)+' / '+chatImgs.length;
+}
+function chatPrev(){chatShow(chatI-1);}
+function chatNext(){chatShow(chatI+1);}
+chatShow(0);
+// Lightbox padrao para todas as imagens
+let lbList=[], lbI=0;
+function openLB(src,cap){
+ // se veio dos carrosseis, navega na lista certa. Senao, lista solo
+ const vwSrcs=vwImgs.map(o=>o.src);
+ const chatSrcs=chatImgs.map(o=>o.src);
+ if(vwSrcs.includes(src)){lbList=vwImgs; lbI=vwSrcs.indexOf(src);}
+ else if(chatSrcs.includes(src)){lbList=chatImgs; lbI=chatSrcs.indexOf(src);}
+ else{lbList=[{src:src,cap:cap||''}]; lbI=0;}
+ showLB();
+ document.getElementById('lightbox').style.display='flex';
+}
+function showLB(){
+ document.getElementById('lb-img').src=lbList[lbI].src;
+ document.getElementById('lb-cap').textContent=lbList[lbI].cap||'';
+ document.getElementById('lb-count').textContent=(lbI+1)+' / '+lbList.length;
+}
+function lbPrev(){lbI=(lbI-1+lbList.length)%lbList.length; showLB();}
+function lbNext(){lbI=(lbI+1)%lbList.length; showLB();}
+function closeLB(){document.getElementById('lightbox').style.display='none';}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLB(); if(e.key==='ArrowLeft')lbPrev(); if(e.key==='ArrowRight')lbNext();});
+</script>
+<div id="lightbox" onclick="if(event.target===this)closeLB()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:9999;align-items:center;justify-content:center;flex-direction:column;padding:20px;">
+  <img id="lb-img" src="" style="max-width:95vw;max-height:85vh;border-radius:10px;box-shadow:0 0 40px rgba(0,0,0,.6);">
+  <div style="display:flex;align-items:center;gap:18px;margin-top:12px;">
+    <button onclick="lbPrev()" style="font-size:24px;padding:8px 16px;border-radius:10px;border:1px solid #38bdf8;background:#1e293b;color:#fff;cursor:pointer;">‹</button>
+    <span id="lb-count" style="color:#93c5fd;font-size:14px;"></span>
+    <button onclick="lbNext()" style="font-size:24px;padding:8px 16px;border-radius:10px;border:1px solid #38bdf8;background:#1e293b;color:#fff;cursor:pointer;">›</button>
+    <button onclick="closeLB()" style="font-size:14px;padding:8px 16px;border-radius:10px;border:1px solid #64748b;background:#334155;color:#fff;cursor:pointer;">Fechar ✕</button>
+  </div>
+  <div id="lb-cap" style="color:#e2e8f0;font-size:14px;margin-top:8px;"></div>
+</div>
+</body>
+</html>
