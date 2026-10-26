@@ -30,3 +30,22 @@ h3{font-family:'Barlow Condensed',Inter,sans-serif;font-size:34px;letter-spacing
 footer{text-align:center;padding:28px;color:#5b6b82;font-size:12px;letter-spacing:1px;text-transform:uppercase}
 a{color:var(--acc2)}
 @media(max-width:600px){.hero h1{font-size:42px}}
+
+/* 3D CAROUSEL */
+.carousel3d{position:relative;margin:12px 0 6px;background:#0a1018;border:1px solid #1e2b3f;border-radius:14px;padding:14px;overflow:hidden}
+.carousel3d-stage{perspective:1200px;height:520px;position:relative;overflow:hidden;border-radius:10px}
+.carousel3d-track{position:absolute;inset:0;transform-style:preserve-3d}
+.carousel3d-slide{position:absolute;top:50%;left:50%;width:62%;height:88%;transform:translate(-50%,-50%);transition:transform .55s cubic-bezier(.2,.8,.2,1),filter .55s,opacity .55s;transform-style:preserve-3d;border-radius:10px;overflow:hidden;background:#0f172a;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+.carousel3d-slide img{width:100%;height:100%;object-fit:contain;display:block}
+.carousel3d-slide.carousel3d-center{transform:translate(-50%,-50%) translateZ(0) scale(1.1);z-index:30;filter:none;opacity:1;cursor:zoom-in}
+.carousel3d-slide.carousel3d-left{transform:translate(-50%,-50%) translateX(-110%) rotateY(45deg) translateZ(-200px) scale(.65);z-index:20;filter:blur(1.5px) brightness(.55);opacity:.75;cursor:pointer}
+.carousel3d-slide.carousel3d-right{transform:translate(-50%,-50%) translateX(110%) rotateY(-45deg) translateZ(-200px) scale(.65);z-index:20;filter:blur(1.5px) brightness(.55);opacity:.75;cursor:pointer}
+.carousel3d-slide.carousel3d-far-left{transform:translate(-50%,-50%) translateX(-170%) rotateY(55deg) translateZ(-350px) scale(.45);z-index:10;filter:blur(4px) brightness(.3);opacity:.3;pointer-events:none}
+.carousel3d-slide.carousel3d-far-right{transform:translate(-50%,-50%) translateX(170%) rotateY(-55deg) translateZ(-350px) scale(.45);z-index:10;filter:blur(4px) brightness(.3);opacity:.3;pointer-events:none}
+.carousel3d-slide.hidden{opacity:0;pointer-events:none}
+.carousel3d-controls{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:12px}
+.carousel3d-controls button{font-size:22px;padding:6px 16px;border-radius:8px;border:1px solid #38bdf8;background:#1e293b;color:#fff;cursor:pointer;transition:background .2s,transform .2s}
+.carousel3d-controls button:hover{background:#38bdf8;color:#0f172a;transform:scale(1.05)}
+.carousel3d-count{font-size:13px;color:#93c5fd;font-family:'JetBrains Mono',Consolas,monospace}
+.carousel3d-cap{font-size:13px;color:#cbd5e1;margin-top:6px;min-height:18px}
+@media(max-width:600px){.carousel3d-stage{height:320px}.carousel3d-slide{width:78%;height:84%}}
